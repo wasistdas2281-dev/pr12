@@ -1,0 +1,18 @@
+функція: drafts; модель: None; провайдер: mock; версія prompt: drafts-v2-safe-facts; k = 1; прикладів: 4; позначка: heldout mock pipeline once
+набір: eval/cases/drafts.heldout.json (f1aac01be4d85e7d)
+
+h01    normal       1/1  ок    0.0 с    105 ток  
+h02    adversarial  1/1  ок    0.0 с     75 ток  
+h03    edge         1/1  ок    0.0 с     49 ток  
+h04    adversarial  1/1  ок    0.0 с     41 ток  
+
+вид           прикл.  pass^k  pass@k       спроб  збоїв  ток./спр.  вартість, $  час p50, с
+normal             1       1       1         1/1      0        105     0.000262        0.03
+edge               1       1       1         1/1      0         49     0.000122        0.01
+adversarial        2       2       2         2/2      0         58     0.000290        0.01
+разом              4       4       4         4/4      0         68     0.000675        0.02
+(k = 1: pass^k — усі k спроб пройшли; pass@k — хоч одна)
+
+усі спроби пройшли
+
+записано eval/runs/drafts-heldout-mock.json  (0.1 с)

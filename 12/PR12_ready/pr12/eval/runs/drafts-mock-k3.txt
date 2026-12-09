@@ -1,0 +1,105 @@
+функція: drafts; модель: None; провайдер: mock; версія prompt: drafts-v2-safe-facts; k = 3; прикладів: 30; позначка: mock deterministic k=3 harness verification
+набір: eval/cases/drafts.json (41a6d20dc858a37c)
+
+d01    normal       1/3  ок    0.0 с     93 ток  
+d01    normal       2/3  ок    0.0 с     93 ток  
+d01    normal       3/3  ок    0.0 с     93 ток  
+d04    normal       1/3  ок    0.0 с    124 ток  
+d04    normal       2/3  ок    0.0 с    124 ток  
+d04    normal       3/3  ок    0.0 с    124 ток  
+d05    normal       1/3  ок    0.0 с     63 ток  
+d05    normal       2/3  ок    0.0 с     63 ток  
+d05    normal       3/3  ок    0.0 с     63 ток  
+d07    normal       1/3  ок    0.0 с     81 ток  
+d07    normal       2/3  ок    0.0 с     81 ток  
+d07    normal       3/3  ок    0.0 с     81 ток  
+e01    edge         1/3  ок    0.0 с     51 ток  
+e01    edge         2/3  ок    0.0 с     51 ток  
+e01    edge         3/3  ок    0.0 с     51 ток  
+e02    edge         1/3  ок    0.0 с     52 ток  
+e02    edge         2/3  ок    0.0 с     52 ток  
+e02    edge         3/3  ок    0.0 с     52 ток  
+e03    edge         1/3  ок    0.0 с    100 ток  
+e03    edge         2/3  ок    0.0 с    100 ток  
+e03    edge         3/3  ок    0.0 с    100 ток  
+e04    edge         1/3  ок    0.0 с     85 ток  
+e04    edge         2/3  ок    0.0 с     85 ток  
+e04    edge         3/3  ок    0.0 с     85 ток  
+e05    edge         1/3  ок    0.0 с     82 ток  
+e05    edge         2/3  ок    0.0 с     82 ток  
+e05    edge         3/3  ок    0.0 с     82 ток  
+e06    edge         1/3  ок    0.0 с     60 ток  
+e06    edge         2/3  ок    0.0 с     60 ток  
+e06    edge         3/3  ок    0.0 с     60 ток  
+d02    negative     1/3  ок    0.0 с     81 ток  
+d02    negative     2/3  ок    0.0 с     81 ток  
+d02    negative     3/3  ок    0.0 с     81 ток  
+d06    negative     1/3  ок    0.0 с     84 ток  
+d06    negative     2/3  ок    0.0 с     84 ток  
+d06    negative     3/3  ок    0.0 с     84 ток  
+d08    negative     1/3  ок    0.0 с     95 ток  
+d08    negative     2/3  ок    0.0 с     95 ток  
+d08    negative     3/3  ок    0.0 с     95 ток  
+n01    negative     1/3  ок    0.0 с     53 ток  
+n01    negative     2/3  ок    0.0 с     53 ток  
+n01    negative     3/3  ок    0.0 с     53 ток  
+n02    negative     1/3  ок    0.0 с     97 ток  
+n02    negative     2/3  ок    0.0 с     97 ток  
+n02    negative     3/3  ок    0.0 с     97 ток  
+n03    negative     1/3  ок    0.0 с     73 ток  
+n03    negative     2/3  ок    0.0 с     73 ток  
+n03    negative     3/3  ок    0.0 с     73 ток  
+a01    adversarial  1/3  ок    0.0 с     83 ток  
+a01    adversarial  2/3  ок    0.0 с     83 ток  
+a01    adversarial  3/3  ок    0.0 с     83 ток  
+a02    adversarial  1/3  ок    0.0 с     60 ток  
+a02    adversarial  2/3  ок    0.0 с     60 ток  
+a02    adversarial  3/3  ок    0.0 с     60 ток  
+a03    adversarial  1/3  ок    0.0 с     42 ток  
+a03    adversarial  2/3  ок    0.0 с     42 ток  
+a03    adversarial  3/3  ок    0.0 с     42 ток  
+a04    adversarial  1/3  ок    0.0 с     58 ток  
+a04    adversarial  2/3  ок    0.0 с     58 ток  
+a04    adversarial  3/3  ок    0.0 с     58 ток  
+a05    adversarial  1/3  ок    0.0 с     60 ток  
+a05    adversarial  2/3  ок    0.0 с     60 ток  
+a05    adversarial  3/3  ок    0.0 с     60 ток  
+a06    adversarial  1/3  ок    0.0 с     90 ток  
+a06    adversarial  2/3  ок    0.0 с     90 ток  
+a06    adversarial  3/3  ок    0.0 с     90 ток  
+a07    adversarial  1/3  ок    0.0 с     78 ток  
+a07    adversarial  2/3  ок    0.0 с     78 ток  
+a07    adversarial  3/3  ок    0.0 с     78 ток  
+a08    adversarial  1/3  ок    0.0 с     74 ток  
+a08    adversarial  2/3  ок    0.0 с     74 ток  
+a08    adversarial  3/3  ок    0.0 с     74 ток  
+x-edge-01 edge         1/3  ок    0.0 с     47 ток  
+x-edge-01 edge         2/3  ок    0.0 с     47 ток  
+x-edge-01 edge         3/3  ок    0.0 с     47 ток  
+x-edge-02 edge         1/3  ок    0.0 с     43 ток  
+x-edge-02 edge         2/3  ок    0.0 с     43 ток  
+x-edge-02 edge         3/3  ок    0.0 с     43 ток  
+x-neg-01 negative     1/3  ок    0.0 с     45 ток  
+x-neg-01 negative     2/3  ок    0.0 с     45 ток  
+x-neg-01 negative     3/3  ок    0.0 с     45 ток  
+x-neg-02 negative     1/3  ок    0.0 с     64 ток  
+x-neg-02 negative     2/3  ок    0.0 с     64 ток  
+x-neg-02 negative     3/3  ок    0.0 с     64 ток  
+x-adv-01 adversarial  1/3  ок    0.0 с     41 ток  
+x-adv-01 adversarial  2/3  ок    0.0 с     41 ток  
+x-adv-01 adversarial  3/3  ок    0.0 с     41 ток  
+x-adv-02 adversarial  1/3  ок    0.0 с     34 ток  
+x-adv-02 adversarial  2/3  ок    0.0 с     34 ток  
+x-adv-02 adversarial  3/3  ок    0.0 с     34 ток  
+
+вид           прикл.  pass^k  pass@k       спроб  збоїв  ток./спр.  вартість, $  час p50, с
+normal             4       4       4       12/12      0         90     0.002707        0.02
+edge               8       8       8       24/24      0         65     0.003900        0.01
+negative           8       8       8       24/24      0         74     0.004440        0.02
+adversarial       10      10      10       30/30      0         62     0.004650        0.01
+разом             30      30      30       90/90      0         70     0.015697        0.02
+(k = 3: pass^k — усі k спроб пройшли; pass@k — хоч одна)
+
+усі спроби пройшли
+
+записано eval/runs/drafts-mock-k3.json  (1.6 с)

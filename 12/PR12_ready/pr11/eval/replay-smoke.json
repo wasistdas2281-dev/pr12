@@ -1,0 +1,570 @@
+{
+  "sequence": [
+    "d03",
+    "d02",
+    "d02",
+    "d08",
+    "d04",
+    "d03",
+    "d07",
+    "d02",
+    "d05",
+    "d04",
+    "d02",
+    "d01",
+    "d01",
+    "d07",
+    "d07",
+    "d04",
+    "d08",
+    "d06",
+    "d07",
+    "d05"
+  ],
+  "summary": {
+    "without_cache": {
+      "orders": 20,
+      "statuses": {
+        "done": 20
+      },
+      "cache_hits": 0,
+      "provider_attempts": 20,
+      "cost_total_usd": 0.00448,
+      "wall_p50_s": 0.029135917000076006
+    },
+    "with_cache": {
+      "orders": 20,
+      "statuses": {
+        "done": 20
+      },
+      "cache_hits": 12,
+      "provider_attempts": 8,
+      "cost_total_usd": 0.001785,
+      "wall_p50_s": 0.005448949000083303
+    }
+  },
+  "without_cache": [
+    {
+      "request_id": "d03",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.0002325,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 93,
+        "total_tokens": 93
+      },
+      "wall": 0.05760400400004073
+    },
+    {
+      "request_id": "d02",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.0002025,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 81,
+        "total_tokens": 81
+      },
+      "wall": 0.02636696500007929
+    },
+    {
+      "request_id": "d02",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.0002025,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 81,
+        "total_tokens": 81
+      },
+      "wall": 0.026355136000120183
+    },
+    {
+      "request_id": "d08",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.0002375,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 95,
+        "total_tokens": 95
+      },
+      "wall": 0.03491554700008237
+    },
+    {
+      "request_id": "d04",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.00031,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 124,
+        "total_tokens": 124
+      },
+      "wall": 0.03517788300018765
+    },
+    {
+      "request_id": "d03",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.0002325,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 93,
+        "total_tokens": 93
+      },
+      "wall": 0.02867594300005294
+    },
+    {
+      "request_id": "d07",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.0002025,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 81,
+        "total_tokens": 81
+      },
+      "wall": 0.029513171999951737
+    },
+    {
+      "request_id": "d02",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.0002025,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 81,
+        "total_tokens": 81
+      },
+      "wall": 0.029055601000209208
+    },
+    {
+      "request_id": "d05",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.0001575,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 63,
+        "total_tokens": 63
+      },
+      "wall": 0.025533401000075173
+    },
+    {
+      "request_id": "d04",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.00031,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 124,
+        "total_tokens": 124
+      },
+      "wall": 0.03757114199993339
+    },
+    {
+      "request_id": "d02",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.0002025,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 81,
+        "total_tokens": 81
+      },
+      "wall": 0.026050337000015134
+    },
+    {
+      "request_id": "d01",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.0002325,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 93,
+        "total_tokens": 93
+      },
+      "wall": 0.028754620999961844
+    },
+    {
+      "request_id": "d01",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.0002325,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 93,
+        "total_tokens": 93
+      },
+      "wall": 0.029135917000076006
+    },
+    {
+      "request_id": "d07",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.0002025,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 81,
+        "total_tokens": 81
+      },
+      "wall": 0.027226613000038924
+    },
+    {
+      "request_id": "d07",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.0002025,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 81,
+        "total_tokens": 81
+      },
+      "wall": 0.0275026900001194
+    },
+    {
+      "request_id": "d04",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.00031,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 124,
+        "total_tokens": 124
+      },
+      "wall": 0.036207517999855554
+    },
+    {
+      "request_id": "d08",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.0002375,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 95,
+        "total_tokens": 95
+      },
+      "wall": 0.030011259000048085
+    },
+    {
+      "request_id": "d06",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.00021,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 84,
+        "total_tokens": 84
+      },
+      "wall": 0.02958173000001807
+    },
+    {
+      "request_id": "d07",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.0002025,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 81,
+        "total_tokens": 81
+      },
+      "wall": 0.03417002100013633
+    },
+    {
+      "request_id": "d05",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.0001575,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 63,
+        "total_tokens": 63
+      },
+      "wall": 0.02763950600001408
+    }
+  ],
+  "with_cache": [
+    {
+      "request_id": "d03",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.0002325,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 93,
+        "total_tokens": 93
+      },
+      "wall": 0.03429676099995049
+    },
+    {
+      "request_id": "d02",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.0002025,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 81,
+        "total_tokens": 81
+      },
+      "wall": 0.027494658000023264
+    },
+    {
+      "request_id": "d02",
+      "status": "done",
+      "cached": true,
+      "attempts": 0,
+      "cost": 0.0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 81,
+        "total_tokens": 81
+      },
+      "wall": 0.0044478480001544085
+    },
+    {
+      "request_id": "d08",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.0002375,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 95,
+        "total_tokens": 95
+      },
+      "wall": 0.027939044999811813
+    },
+    {
+      "request_id": "d04",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.00031,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 124,
+        "total_tokens": 124
+      },
+      "wall": 0.03590322800005197
+    },
+    {
+      "request_id": "d03",
+      "status": "done",
+      "cached": true,
+      "attempts": 0,
+      "cost": 0.0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 93,
+        "total_tokens": 93
+      },
+      "wall": 0.005925429000171789
+    },
+    {
+      "request_id": "d07",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.0002025,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 81,
+        "total_tokens": 81
+      },
+      "wall": 0.027329432999977143
+    },
+    {
+      "request_id": "d02",
+      "status": "done",
+      "cached": true,
+      "attempts": 0,
+      "cost": 0.0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 81,
+        "total_tokens": 81
+      },
+      "wall": 0.004831086999956824
+    },
+    {
+      "request_id": "d05",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.0001575,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 63,
+        "total_tokens": 63
+      },
+      "wall": 0.02975886400008676
+    },
+    {
+      "request_id": "d04",
+      "status": "done",
+      "cached": true,
+      "attempts": 0,
+      "cost": 0.0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 124,
+        "total_tokens": 124
+      },
+      "wall": 0.005448949000083303
+    },
+    {
+      "request_id": "d02",
+      "status": "done",
+      "cached": true,
+      "attempts": 0,
+      "cost": 0.0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 81,
+        "total_tokens": 81
+      },
+      "wall": 0.004531214000053296
+    },
+    {
+      "request_id": "d01",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.0002325,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 93,
+        "total_tokens": 93
+      },
+      "wall": 0.03497852200007401
+    },
+    {
+      "request_id": "d01",
+      "status": "done",
+      "cached": true,
+      "attempts": 0,
+      "cost": 0.0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 93,
+        "total_tokens": 93
+      },
+      "wall": 0.004803565999964121
+    },
+    {
+      "request_id": "d07",
+      "status": "done",
+      "cached": true,
+      "attempts": 0,
+      "cost": 0.0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 81,
+        "total_tokens": 81
+      },
+      "wall": 0.0048418829999263835
+    },
+    {
+      "request_id": "d07",
+      "status": "done",
+      "cached": true,
+      "attempts": 0,
+      "cost": 0.0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 81,
+        "total_tokens": 81
+      },
+      "wall": 0.005430230999991181
+    },
+    {
+      "request_id": "d04",
+      "status": "done",
+      "cached": true,
+      "attempts": 0,
+      "cost": 0.0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 124,
+        "total_tokens": 124
+      },
+      "wall": 0.0046555910000734
+    },
+    {
+      "request_id": "d08",
+      "status": "done",
+      "cached": true,
+      "attempts": 0,
+      "cost": 0.0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 95,
+        "total_tokens": 95
+      },
+      "wall": 0.0043983840000692
+    },
+    {
+      "request_id": "d06",
+      "status": "done",
+      "cached": false,
+      "attempts": 1,
+      "cost": 0.00021,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 84,
+        "total_tokens": 84
+      },
+      "wall": 0.026294725999832735
+    },
+    {
+      "request_id": "d07",
+      "status": "done",
+      "cached": true,
+      "attempts": 0,
+      "cost": 0.0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 81,
+        "total_tokens": 81
+      },
+      "wall": 0.004594068999949741
+    },
+    {
+      "request_id": "d05",
+      "status": "done",
+      "cached": true,
+      "attempts": 0,
+      "cost": 0.0,
+      "usage": {
+        "prompt_tokens": 0,
+        "completion_tokens": 63,
+        "total_tokens": 63
+      },
+      "wall": 0.004560318000130792
+    }
+  ]
+}
